@@ -1,6 +1,6 @@
 # jpeg-compressor
 
-**Important Note**: For secure JPEG decompression, use [Wuffs](https://github.com/google/wuffs), or see the [stb_image_wuffs](https://github.com/richgel999/stb_image_wuffs/) wrapper. This project is quite old and I no longer have time to maintain it.
+**Important Note**: For secure JPEG decompression, use [Wuffs](https://github.com/google/wuffs), or see the [stb_image_wuffs](https://github.com/richgel999/stb_image_wuffs/) wrapper. This project is quite old and I no longer have time to maintain it. The original code was written ~30 years ago and ported over the years.
 
 A small (~1000 lines), easy to use public domain (or Apache 2.0) C++ class in a single source file [jpge.cpp](https://github.com/orian/jpeg-compressor/blob/master/jpge.cpp) that writes baseline [JPEG](http://en.wikipedia.org/wiki/JPEG) compressed images. It supports grayscale and H1V1/H2V1/H2V2 [chroma subsampling](http://en.wikipedia.org/wiki/Chroma_subsampling) factors, [Libjpeg](http://en.wikipedia.org/wiki/Libjpeg)-compatible quality settings, and is reasonably fast with fairly low (typically less than 64KB) memory consumption. The core compression class consists of a single 890 line C++ file with a small header, along with a couple optional higher-level helper/example functions. The current release supports both single pass [Huffman coding](http://en.wikipedia.org/wiki/Huffman_coding) and more efficient (but slower) two pass coding, makes only a single dynamic memory allocation, and now accepts 32-bit source images.
 
